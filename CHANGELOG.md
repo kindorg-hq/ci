@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.4](https://github.com/kindorg-hq/ci/compare/v4.2.3...v4.2.4) (2026-12-30)
+
+
+### Bug Fixes
+
+* **#103:** hello-go fixture on echo v4.16.6 ([#104](https://github.com/kindorg-hq/ci/issues/104)) ([557e6f4](https://github.com/kindorg-hq/ci/commit/557e6f4ec88fef931332839b1d2686fb4e4250ac))
+
 ## [4.2.3](https://github.com/kindorg-hq/ci/compare/v4.2.2...v4.2.3) (2026-11-22)
 
 
